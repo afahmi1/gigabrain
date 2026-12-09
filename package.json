@@ -47,7 +47,7 @@
     "@types/node": "^26.6.6",
     "esbuild": "^0.28.2",
     "obsidian": "^1.14.4",
-    "playwright-core": "^1.65.1",
+    "playwright-core": "^1.65.2",
     "three": "^0.187.0",
     "three-mesh-bvh": "^0.9.18",
     "typescript": "^7.0.2"
